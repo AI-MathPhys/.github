@@ -3,15 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.aurelienpelissier.com/research/"><img src="https://img.shields.io/badge/Website-aurelienpelissier.com-0f172a?style=flat&logo=safari&logoColor=white" alt="Website"/></a>
-  <a href="https://orcid.org/0000-0001-6638-5829"><img src="https://img.shields.io/badge/ORCID-0000--0001--6638--5829-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"/></a>
   <a href="https://github.com/AI-SysBio"><img src="https://img.shields.io/badge/Sister%20Org-AI--SysBio-1e293b?style=flat&logo=github&logoColor=white" alt="AI-SysBio"/></a>
   <img src="https://img.shields.io/badge/Public%20Repos-5-2563eb?style=flat" alt="Public Repos: 5"/>
   <img src="https://img.shields.io/badge/PyPI%20Packages-3-3775A9?style=flat&logo=pypi&logoColor=white" alt="PyPI Packages: 3"/>
   <img src="https://img.shields.io/badge/Formalization-Lean%204%20%2F%20Mathlib-7c3aed?style=flat" alt="Lean 4 / Mathlib"/>
 </p>
 
-Open-source research organization maintained by **[Aurélien Pélissier](https://www.aurelienpelissier.com/research/)** developing mathematically grounded AI libraries, reproducible scientific benchmarks, and machine-checked **Lean 4 / Mathlib** formalizations across **non-Markovian dynamical systems**, **differentiable renewal theory**, **quantum error correction**, **decision-aware Bayesian experimental design**, and **emergent geometry**.
+An open-source research organization developing mathematically grounded AI libraries, reproducible scientific benchmarks, and machine-checked **Lean 4 / Mathlib** formalizations across **non-Markovian dynamical systems**, **differentiable renewal theory**, **quantum error correction**, **decision-aware Bayesian experimental design**, and **emergent geometry**.
 
 ---
 
@@ -121,5 +119,5 @@ pip install dagcert                # Joint root certification & Bayesian experim
 ---
 
 <p align="center">
-  <sub>Systems biology &amp; immunology projects live in our sister organization <a href="https://github.com/AI-SysBio"><strong>AI-SysBio</strong></a> · <a href="https://www.aurelienpelissier.com/research/">aurelienpelissier.com</a></sub>
+  <sub>Systems biology &amp; immunology projects live in our sister organization <a href="https://github.com/AI-SysBio"><strong>AI-SysBio</strong></a> · Initiated by <a href="https://www.aurelienpelissier.com/research/">Aurélien Pélissier</a></sub>
 </p>
