@@ -86,5 +86,5 @@
   <text x="600" y="106" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="0.5" fill="#f8fafc">AI-MathPhys</text>
   <rect x="330" y="124" width="540" height="2.5" rx="1.25" fill="url(#accentLine)"/>
   <text x="600" y="158" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1">Solving Maths and Theoretical Physics with AI</text>
-  <text x="600" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" letter-spacing="0.6" fill="#94a3b8">Non-Markovian Dynamics  ·  Differentiable Renewal Theory  ·  Quantum Error Correction  ·  Decision Certification  ·  Lean 4</text>
+  <text x="600" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.4" fill="#94a3b8">Temporal Networks  ·  Non-Markovian Dynamics  ·  Renewal Theory  ·  Quantum Error Correction  ·  Decision Certification  ·  Lean 4</text>
 </svg>
