@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://github.com/AI-SysBio"><img src="https://img.shields.io/badge/Sister%20Org-AI--SysBio-1e293b?style=flat&logo=github&logoColor=white" alt="AI-SysBio"/></a>
-  <img src="https://img.shields.io/badge/Public%20Repos-6-2563eb?style=flat" alt="Public Repos: 6"/>
   <img src="https://img.shields.io/badge/PyPI%20Packages-3-3775A9?style=flat&logo=pypi&logoColor=white" alt="PyPI Packages: 3"/>
   <img src="https://img.shields.io/badge/Formalization-Lean%204%20%2F%20Mathlib-7c3aed?style=flat" alt="Lean 4 / Mathlib"/>
 </p>
@@ -13,14 +12,31 @@ An open-source research organization developing mathematically grounded AI libra
 
 ---
 
-## Public Repositories at a Glance
+## Research Software and Reproducibility
+
+A central goal of AI-MathPhys is to make the evidence underlying AI-assisted scientific research traceable and independently inspectable, from computational results to manuscript claims and formal statements.
+
+| Resource | What to inspect |
+| :--- | :--- |
+| **[Paper Writer Orchestrator](https://github.com/AI-MathPhys/paper-writer-orchestrator)** | An active research prototype for evidence-first scientific workflows, with versioned evidence, deterministic checks and independent review. Start with the [offline example](https://github.com/AI-MathPhys/paper-writer-orchestrator#quick-start-no-model-account-required) and [verification workflow](https://github.com/AI-MathPhys/paper-writer-orchestrator#evidence-and-verification). |
+| **[DAG-Cert](https://github.com/AI-MathPhys/dag-cert)** | A concrete example of traceability from manuscript claims to executable experiments, checked result archives and formal proofs. See the [reproducibility map](https://github.com/AI-MathPhys/dag-cert/blob/main/REPRODUCIBILITY.md). |
+| **[Temporal Network Curvature](https://github.com/AI-MathPhys/temporal-network-curvature)** | A multi-domain computational research project with data provenance, figure-level evidence and formal statements. The [reproducibility guide](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/docs/REPRODUCIBILITY.md) links the paper's figures to their inputs, validation checks and scripts. |
+
+These examples illustrate concrete reproducibility practices; passing checks establishes the declared relationships tested, not the scientific validity of every claim. Our sister organization [AI-SysBio](https://github.com/AI-SysBio) documents related practices in computational biology.
+
+---
+
+## Selected Public Repositories at a Glance
+
+[Browse all AI-MathPhys public repositories](https://github.com/orgs/AI-MathPhys/repositories).
 
 | Repository | Focus | Package / Archive | Stack | Paper &amp; License |
 | :--- | :--- | :--- | :--- | :--- |
-| **[`temporal-network-curvature`](https://github.com/AI-MathPhys/temporal-network-curvature)** | Curvature principle &amp; multiplicity ordering for temporal-network spreading, 7.4B-event Atlas, live testbeds &amp; certified bounds | [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25033850.svg)](https://doi.org/10.5281/zenodo.25033850) [![Lean 4](https://img.shields.io/badge/Lean%204-52%20theorems%20%2F%200%20sorry-7c3aed.svg)](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | Python · Numba · Go · Lean 4 | [PDF (61 pp.)](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) · MIT |
-| **[`MemDyn`](https://github.com/AI-MathPhys/MemDyn)** | Source-isolated adaptive memory ODEs for interacting networks, causal attribution &amp; orthogonal residualization | [![PyPI](https://img.shields.io/pypi/v/memdyn.svg)](https://pypi.org/project/memdyn/) [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.24874726.svg)](https://doi.org/10.5281/zenodo.24874726) | Python · JAX · SciPy | [PDF (40 pp.)](https://github.com/AI-MathPhys/MemDyn/blob/main/manuscript/MemDyn_manuscript.pdf) · MIT |
-| **[`diff-renewal-network`](https://github.com/AI-MathPhys/diff-renewal-network)** | End-to-end differentiable renewal &amp; semi-Markov networks, neural clocks, Talbot Laplace solvers &amp; sensitivity-aware compression | [![PyPI](https://img.shields.io/pypi/v/diff-renewal-network.svg)](https://pypi.org/project/diff-renewal-network/) [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25034852.svg)](https://doi.org/10.5281/zenodo.25034852) | Python · JAX · Diffrax | [PDF (74 pp.)](https://github.com/AI-MathPhys/diff-renewal-network/blob/main/manuscript/Diff_Renewal_Network_manuscript.pdf) · MIT |
-| **[`dag-cert`](https://github.com/AI-MathPhys/dag-cert)** | Joint root certification &amp; decision-aware Bayesian experimental design on correlated search DAGs | [![PyPI](https://img.shields.io/pypi/v/dagcert.svg)](https://pypi.org/project/dagcert/) [![arXiv](https://img.shields.io/badge/arXiv-2612.02877-b31b1b.svg)](https://arxiv.org/abs/2612.02877) | Python · Lean 4 | [PDF (257 pp.)](https://github.com/AI-MathPhys/dag-cert/blob/main/manuscript/dag_cert_manuscript.pdf) · MIT |
+| **[`paper-writer-orchestrator`](https://github.com/AI-MathPhys/paper-writer-orchestrator)** | Evidence-first AI-assisted research orchestration, evidence tracking, deterministic checks &amp; independent review | [Offline quick start](https://github.com/AI-MathPhys/paper-writer-orchestrator#quick-start-no-model-account-required) | Python · LaTeX · Git | [Documentation](https://github.com/AI-MathPhys/paper-writer-orchestrator#documentation) |
+| **[`temporal-network-curvature`](https://github.com/AI-MathPhys/temporal-network-curvature)** | Curvature principle &amp; multiplicity ordering for temporal-network spreading, 7.4B-event Atlas, live testbeds &amp; certified bounds | [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25033850.svg)](https://doi.org/10.5281/zenodo.25033850) [![Lean 4](https://img.shields.io/badge/Lean%204-52%20theorems%20%2F%200%20sorry-7c3aed.svg)](https://github.com/AI-MathPhys/temporal-network-curvature/tree/main/lean) | Python · Numba · Go · Lean 4 | [PDF](https://github.com/AI-MathPhys/temporal-network-curvature/blob/main/manuscript/Temporal_Network_Curvature_manuscript.pdf) · MIT |
+| **[`MemDyn`](https://github.com/AI-MathPhys/MemDyn)** | Source-isolated adaptive memory ODEs for interacting networks, causal attribution &amp; orthogonal residualization | [![PyPI](https://img.shields.io/pypi/v/memdyn.svg)](https://pypi.org/project/memdyn/) [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.24874726.svg)](https://doi.org/10.5281/zenodo.24874726) | Python · JAX · SciPy | [PDF](https://github.com/AI-MathPhys/MemDyn/blob/main/manuscript/MemDyn_manuscript.pdf) · MIT |
+| **[`diff-renewal-network`](https://github.com/AI-MathPhys/diff-renewal-network)** | End-to-end differentiable renewal &amp; semi-Markov networks, neural clocks, Talbot Laplace solvers &amp; sensitivity-aware compression | [![PyPI](https://img.shields.io/pypi/v/diff-renewal-network.svg)](https://pypi.org/project/diff-renewal-network/) [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25034852.svg)](https://doi.org/10.5281/zenodo.25034852) | Python · JAX · Diffrax | [PDF](https://github.com/AI-MathPhys/diff-renewal-network/blob/main/manuscript/Diff_Renewal_Network_manuscript.pdf) · MIT |
+| **[`dag-cert`](https://github.com/AI-MathPhys/dag-cert)** | Joint root certification &amp; decision-aware Bayesian experimental design on correlated search DAGs | [![PyPI](https://img.shields.io/pypi/v/dagcert.svg)](https://pypi.org/project/dagcert/) [![arXiv](https://img.shields.io/badge/arXiv-2612.02877-b31b1b.svg)](https://arxiv.org/abs/2612.02877) | Python · Lean 4 | [PDF](https://github.com/AI-MathPhys/dag-cert/blob/main/manuscript/dag_cert_manuscript.pdf) · MIT |
 | **[`renewal-qec`](https://github.com/AI-MathPhys/renewal-qec)** | Exact renewal fault-memory identification, logical recovery reversals &amp; hardware replay in QEC | — | Python · PyMatching | [PDF](https://github.com/AI-MathPhys/renewal-qec/blob/main/manuscript/Renewal_QEC_manuscript.pdf) · MIT |
 | **[`renewal-geometry`](https://github.com/AI-MathPhys/renewal-geometry)** | Machine-checked Lean 4 / Mathlib formalization reconstructing spacetime, spectral geometry &amp; SM actions | ![Lean 4](https://img.shields.io/badge/Proved-464%20%2F%20539%20statements-7c3aed.svg) | Lean 4 · Mathlib | [4 Papers](https://github.com/AI-MathPhys/renewal-geometry/tree/main/papers) · Apache-2.0 |
 
@@ -104,7 +120,7 @@ An open-source research organization developing mathematically grounded AI libra
 ### 4. Decision-Aware Bayesian Experimental Design &amp; Certification
 
 - **[`AI-MathPhys/dag-cert`](https://github.com/AI-MathPhys/dag-cert)** — *Certify the Decision, Not the Outcome: Bayesian Experimental Design on Search Graphs* ([arXiv:2612.02877](https://arxiv.org/abs/2612.02877))  
-  Unifies exact conic minimax decision geometry, witness-mixture acquisition (**CD-Joint** / **Adaptive LMA-CD**), shared-frontier DAG expansion ($O(1)$ vs. $\Omega(2^D)$ discovery separation), and decision-local stopping (**Summed Tails** / **DF-LCV-SE**) across synthetic graphs, protein engineering, agentic workflows, and SameGame—accompanied by `76` SHA-256-verified experimental suites, a 257-page monograph, and complete **Lean 4 / Mathlib** proofs (`146` manuscript results, `141` modules, `459/459` axiom-audited theorems, `0 sorry`).
+  Unifies exact conic minimax decision geometry, witness-mixture acquisition (**CD-Joint** / **Adaptive LMA-CD**), shared-frontier DAG expansion ($O(1)$ vs. $\Omega(2^D)$ discovery separation), and decision-local stopping (**Summed Tails** / **DF-LCV-SE**) across synthetic graphs, protein engineering, agentic workflows, and SameGame—accompanied by `76` SHA-256-verified experimental suites, a research monograph, and complete **Lean 4 / Mathlib** proofs (`146` manuscript results, `141` modules, `459/459` axiom-audited theorems, `0 sorry`).
 
 ### 5. Formalized Mathematical Physics in Lean 4
 
